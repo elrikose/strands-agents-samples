@@ -1,0 +1,9 @@
+[project]
+name = "strands-agents-samples"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "strands-agents>=1.20.0",
+]
